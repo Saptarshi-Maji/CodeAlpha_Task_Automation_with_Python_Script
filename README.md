@@ -152,15 +152,4 @@ Some features that can be added in future versions:
 - File organization by image extensions.
 - Detailed activity logs.
 
-## 👨‍💻 Author
-
-**Saptarshi Maji**
-
-B.Tech – Computer Science & Engineering  
-Asansol Engineering College
-
-## 📜 License
-
-This project is open-source and available under the **MIT License**.
-
 ---
